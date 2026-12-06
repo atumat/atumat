@@ -4,7 +4,6 @@ I graduated with a Bachelor’s degree in Computer Science and Engineering. I ha
 
 </p>  
 
-
 <p align="justify">
 
 I am open to opportunities in Software Engineering/Development roles. Reach out to me at atumat@gmail.com  <br>
